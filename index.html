@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Handpicked furniture and decor to make your home warm, stylish and comfortable.">
+  <title>Furniture | Style Your Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <!-- Header -->
+  <header id="header">
+    <div class="wrap nav">
+      <a href="#top" class="logo">Furniture</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links">&#9776;</button>
+
+      <nav class="links" id="links">
+        <a href="#top">Home</a>
+        <a href="#how">Services</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <img class="hero-img" src="furniture-hero-img.webp" alt="Wicker chair with plant" fetchpriority="high">
+
+        <div class="hero-card">
+          <small>New Arrival</small>
+          <h1>Discover Our New Collection</h1>
+          <p>Handpicked furniture and decor to make your home feel warm, stylish and comfortable.</p>
+          <a href="#products" class="btn">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="wrap features">
+        <div class="feat">
+          <img src="deleviry-im.png" alt="" class="feat-icon">
+          <div>
+            <h3>Free Delivery</h3>
+            <p>On orders over $100</p>
+          </div>
+        </div>
+
+        <div class="feat">
+          <img src="shield-1 1.png" alt="" class="feat-icon">
+          <div>
+            <h3>Support 24/7</h3>
+            <p>We're here to help anytime</p>
+          </div>
+        </div>
+
+        <div class="feat">
+          <img src="cycle-img.png" alt="" class="feat-icon">
+          <div>
+            <h3>100% Authentic</h3>
+            <p>Quality you can trust</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inspiration Collection -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="title">
+          <h2>Inspiration Collection</h2>
+          <p>Fresh ideas to style every corner of your home.</p>
+        </div>
+
+        <div class="grid3">
+          <img src="sec2-img1.webp" alt="Plant stand" loading="lazy">
+          <img class="low" src="sec2-img2.webp" alt="Cabinet and pouf" loading="lazy">
+          <img src="furniture-image10.jpg" alt="Black pendant lamp" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Beautify Your Space -->
+    <section class="beauty" id="about">
+      <div class="wrap beauty-grid">
+        <div>
+          <h2>Beautify Your Space</h2>
+          <p>Small changes make a big difference. Explore our collection and create a space that feels like you.</p>
+          <a href="#products" class="btn">Learn More</a>
+        </div>
+        <img src="home.webp" alt="Woman in hat" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Browse The Range -->
+    <section id="products">
+      <div class="wrap">
+        <div class="title">
+          <h2>Browse The Range</h2>
+          <p>Find the perfect pieces for every room.</p>
+        </div>
+
+        <div class="grid3">
+          <div>
+            <img src="dinning-room.webp" alt="Dining" loading="lazy">
+            <p class="cap">Dining</p>
+          </div>
+          <div>
+            <img src="LIVING-image.webp" alt="Living" loading="lazy">
+            <p class="cap">Living</p>
+          </div>
+          <div>
+            <img src="Bedroom.webp" alt="Bedroom" loading="lazy">
+            <p class="cap">Bedroom</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how">
+      <div class="wrap">
+        <div class="title">
+          <h2>How It Works</h2>
+          <p>Three simple steps from order to your door.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="step">
+            <img src="sec5-img1.png" alt="" loading="lazy">
+            <div class="num">1</div>
+            <h3>Purchase Securely</h3>
+            <p>Pay safely with fast, secure checkout.</p>
+          </div>
+          <div class="step">
+            <img src="sec5-img2.png" alt="" loading="lazy">
+            <div class="num">2</div>
+            <h3>Ships From Warehouse</h3>
+            <p>Your order is packed and shipped within days.</p>
+          </div>
+          <div class="step">
+            <img src="style-room.png" alt="" loading="lazy">
+            <div class="num">3</div>
+            <h3>Style Your Room</h3>
+            <p>Unbox, arrange and enjoy your new space.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mailing List -->
+    <section class="mail">
+      <div class="wrap">
+        <h2>Join Our Mailing List</h2>
+        <p>Sign up to receive inspiration, product updates, and special offers from our team.</p>
+
+        <form id="mail-form" novalidate>
+          <input type="email" id="email" placeholder="example@gmail.com" aria-label="Email">
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <h3>About Us</h3>
+        <p>We bring quality furniture and thoughtful design together to help you build a home you love.</p>
+        <h3 class="follow">Follow Us</h3>
+        <div class="social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Instagram Shop</h3>
+        <div class="insta">
+          <img src="section7-img1.png" alt="" loading="lazy">
+          <img src="section7-img2.png" alt="" loading="lazy">
+          <img src="section7-img3.png" alt="" loading="lazy">
+          <img src="section7-img4.png" alt="" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
